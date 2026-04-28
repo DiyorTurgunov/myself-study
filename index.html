@@ -1,0 +1,77 @@
+
+</DOCTYPE html>
+<html lang="uz">
+    <head>
+        <meta charset="UTF-8">
+        <title>My Site</title>
+    </head>
+      <body>
+        <h1>Self Study</h1>
+      </body>
+      <header>
+        <h2> Menu</h2>
+        <nav>
+        <a href="about.html"> <button onclick="about.html"></button>Biz haqimizda</a>
+        <a href="contact.html"> <button onclick="contact.html"></button>Bog'lanish uchun</a>
+        <a href="services.html"> <button onclick="services.html"></button>Xizmatlar</a>
+      </nav>  
+    </header>
+      <style>
+        body {            
+            font-family: sans-serif;
+            background: aqua;
+            padding: 25px;
+            text-decoration: none;
+            text-align: center;    
+        }
+            header {
+                background: white;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                text-align: center;
+                text-decoration: rgb(233, 11, 11);
+                padding: 20px;
+            }
+            nav a {
+                margin: 10px;
+                display: flex;
+                color: rgb(0, 0, 0)
+                                }
+                nav a:hover {
+                    color: yellow;
+                }
+                section {
+                    text-align: center;
+                    padding: 50px;
+                }            
+     </style>
+     <section>
+     <div class="cards">
+        <div class="card"> <h1> Prezentatsiyalar</h1> </div>
+        <div class="card"> <h1> Mustaqil ishlar</h1></div>
+        <div class="card"> <h1> Referatlar</h1></div>
+        <div class="card"> <h1> Tezislar</h1> </div>
+        </div>
+     </section>
+     <style>
+        .cards {
+            display: flex;
+            padding: 20px;
+            justify-content: center;
+            gap: 20px;
+            color: red;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        @media (max-width: 600px) {
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+     </style>
+     </html>
